@@ -1,0 +1,11 @@
+transformers
+chromadb
+ollama
+streamlit
+pymupdf
+pytesseract
+pillow
+pandas
+python-docx
+openpyxl
+beautifulsoup4
